@@ -1,0 +1,6 @@
+openai>=2.0.0
+python-dotenv
+tqdm
+orjson
+jsonschema
+tenacity

@@ -1,0 +1,9 @@
+{
+    "model": "gpt-5.5",
+    "batch_size": 100,
+    "temperature": 0.2,
+    "max_retries": 3,
+    "input_file": "input/dico_mots.json",
+    "output_dir": "output",
+    "language": "fr"
+}
